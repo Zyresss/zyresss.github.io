@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="742" viewBox="0 0 1440 742" font-family="Arial, sans-serif">
+  <defs>
+    <linearGradient id="nav" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#172d4a"/><stop offset="1" stop-color="#101e33"/></linearGradient>
+    <linearGradient id="banner" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1b365a"/><stop offset="1" stop-color="#285487"/></linearGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0v25" fill="none" stroke="#a9c9ef" stroke-opacity=".16"/></pattern>
+  </defs>
+  <rect width="1440" height="742" fill="#eef3f9"/>
+  <rect width="244" height="742" fill="url(#nav)"/>
+  <rect x="28" y="25" width="40" height="40" rx="11" fill="#c8dfff"/>
+  <g fill="none" stroke="#214772" stroke-width="1.8"><ellipse cx="48" cy="38" rx="9" ry="4"/><path d="M39 38v13c0 5 18 5 18 0V38m-18 6c0 5 18 5 18 0"/></g>
+  <text x="82" y="53" fill="#f5f8fc" font-size="25" font-weight="700">DBMS</text>
+  <path d="M28 92h188" stroke="#3c526d"/>
+  <text x="32" y="122" fill="#abc1de" font-size="12" font-weight="700" letter-spacing="1.8">DATABASE TOOLS</text>
+  <rect x="19" y="141" width="206" height="47" rx="9" fill="#c8dfff"/>
+  <g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 157h15v16H35z M35 164h15m-7-7v16" stroke="#214772"/>
+    <path d="M35 202h15v7H35z m0 10h15v7H35z M38 206h.5m-.5 17h.5 M35 251h15v12H35z M34 248h17v4H34z M41 256h4 M48 296a8 8 0 1 0 1 10m1-13v6h-6" stroke="#c4d6eb"/>
+  </g>
+  <g font-size="16" font-weight="700" fill="#dbe7f8">
+    <text x="64" y="171" fill="#183b64">Overview</text><text x="64" y="218">Databases</text><text x="64" y="261">Backups</text><text x="64" y="305">Restore</text>
+  </g>
+  <path d="M28 661h188" stroke="#3c526d"/>
+  <rect x="28" y="678" width="34" height="34" rx="17" fill="#345476"/>
+  <text x="45" y="699" text-anchor="middle" fill="#eef5ff" font-size="12" font-weight="700">DB</text>
+  <text x="73" y="700" fill="#e5edf7" font-size="14">Admin workspace</text>
+  <rect x="244" width="1196" height="84" fill="#fbfdff"/>
+  <path d="M244 84h1196" stroke="#d0dce9"/>
+  <text x="280" y="48" fill="#54708b" font-size="16">Workspace</text>
+  <text x="368" y="48" fill="#627d98" font-size="16">/</text>
+  <text x="385" y="48" fill="#192f4b" font-size="16" font-weight="700">Overview</text>
+  <rect x="1192" y="24" width="212" height="36" rx="18" fill="#e8f0fb"/>
+  <circle cx="1210" cy="42" r="4.5" fill="#4675a7"/>
+  <text x="1223" y="47" fill="#3a5779" font-size="13" font-weight="700" letter-spacing=".7">DEMO WORKSPACE</text>
+  <rect x="280" y="110" width="1124" height="158" rx="17" fill="url(#banner)"/>
+  <rect x="1038" y="110" width="338" height="158" fill="url(#grid)"/>
+  <g transform="translate(1265 144)" fill="#2a5889" stroke="#bbd9fd" stroke-width="2.5" opacity=".85">
+    <path d="M-51 19v55c0 24 102 24 102 0V19z"/><ellipse cy="19" rx="51" ry="19"/>
+    <path d="M-51 45c0 24 102 24 102 0" fill="none"/>
+  </g>
+  <text x="308" y="149" fill="#c7dffc" font-size="13" font-weight="700" letter-spacing="2">MYSQL WORKSPACE</text>
+  <text x="306" y="194" fill="#f8fbff" font-size="42" font-weight="700" letter-spacing="-1.3">Backup console</text>
+  <text x="308" y="227" fill="#dceafa" font-size="18">Browse your databases, create backups, and restore data.</text>
+  <g fill="#fff" stroke="#d8e2ee"><rect x="280" y="290" width="360" height="91" rx="13"/><rect x="662" y="290" width="360" height="91" rx="13"/><rect x="1044" y="290" width="360" height="91" rx="13"/></g>
+  <g fill="#e7effc"><rect x="300" y="309" width="52" height="52" rx="13"/><rect x="682" y="309" width="52" height="52" rx="13"/><rect x="1064" y="309" width="52" height="52" rx="13"/></g>
+  <g fill="none" stroke="#2c5b92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M317 323h18v10h-18z m0 14h18v10h-18z M321 328h1m-1 14h1 M699 333h18v14h-18z M708 322v17m-5-5 5 5 5-5 M1090 325a10 10 0 1 0 10 10 10 10 0 0 0-10-10z m0 4v7l4 2"/>
+  </g>
+  <g fill="#4b6380" font-size="14"><text x="369" y="321">Connected servers</text><text x="751" y="321">Available backups</text><text x="1133" y="321">Latest backup</text></g>
+  <g fill="#193552" font-size="26" font-weight="700"><text x="368" y="353">02</text><text x="750" y="353">08</text><text x="1132" y="353">Today, 09:42</text></g>
+  <rect x="280" y="403" width="1124" height="302" rx="16" fill="#fff" stroke="#d8e2ee"/>
+  <text x="303" y="443" fill="#173651" font-size="23" font-weight="700">Recent backups</text>
+  <text x="303" y="469" fill="#54708b" font-size="15">Review backup history and select a restore point.</text>
+  <rect x="1234" y="423" width="147" height="39" rx="9" fill="#24558a"/>
+  <text x="1307.5" y="448" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">+ New backup</text>
+  <rect x="301" y="492" width="1082" height="38" rx="7" fill="#edf3fb"/>
+  <g fill="#4b6380" font-size="12" font-weight="700" letter-spacing=".8"><text x="318" y="516">DATABASE</text><text x="645" y="516">SERVER</text><text x="838" y="516">CREATED</text><text x="1070" y="516">STATUS</text></g>
+  <path d="M303 582h1078m-1078 51h1078" stroke="#e0e9f3"/>
+  <g fill="#1e3a59" font-family="Consolas, monospace" font-size="16" font-weight="700"><text x="319" y="562">inventory_demo</text><text x="319" y="614">orders_demo</text><text x="319" y="665">reporting_demo</text></g>
+  <g fill="#4a6582" font-size="15"><text x="645" y="562">Server 01</text><text x="645" y="614">Server 01</text><text x="645" y="665">Server 02</text><text x="838" y="562">Today, 09:42</text><text x="838" y="614">Yesterday, 14:08</text><text x="838" y="665">Yesterday, 11:26</text></g>
+  <g fill="#e5f3eb"><rect x="1065" y="542" width="107" height="28" rx="14"/><rect x="1065" y="594" width="107" height="28" rx="14"/><rect x="1065" y="645" width="107" height="28" rx="14"/></g>
+  <g fill="#27613f" font-size="13" font-weight="700"><text x="1080" y="561">✓ Complete</text><text x="1080" y="613">✓ Complete</text><text x="1080" y="664">✓ Complete</text></g>
+  <g fill="#28578a" font-size="14" font-weight="700" text-anchor="end"><text x="1364" y="562">Restore ↗</text><text x="1364" y="614">Restore ↗</text><text x="1364" y="665">Restore ↗</text></g>
+</svg>

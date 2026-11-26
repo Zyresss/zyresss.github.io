@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" width="1160" height="800">
+  <defs>
+    <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#342658" flood-opacity=".16"/></filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#8e7cac" opacity=".24"/></pattern>
+  </defs>
+  <rect width="1160" height="800" fill="#dcd2ea"/>
+  <rect width="1160" height="800" fill="url(#dots)"/>
+  <g font-family="Arial, sans-serif">
+    <g filter="url(#shadow)">
+      <rect x="106" y="112" width="690" height="576" rx="30" fill="#fdfaff"/>
+      <path d="M106 188h690" stroke="#e5ddee" stroke-width="2"/>
+      <circle cx="146" cy="151" r="6" fill="#7d669f"/><circle cx="169" cy="151" r="6" fill="#af99c7"/><circle cx="192" cy="151" r="6" fill="#d4c4e2"/>
+      <text x="150" y="253" fill="#5c4882" font-size="17" letter-spacing="3">FORM EDITOR</text>
+      <text x="146" y="308" fill="#251a38" font-size="39" font-weight="700">Workshop feedback</text>
+      <g fill="#fff" stroke="#e2d8ed" stroke-width="2">
+        <rect x="150" y="344" width="600" height="118" rx="16"/><rect x="150" y="480" width="600" height="154" rx="16"/>
+      </g>
+      <g fill="#372950" font-size="22" font-weight="700"><text x="178" y="382">Your name</text><text x="178" y="518">How was the workshop?</text></g>
+      <path d="M178 426h298" stroke="#ddd3e9" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="190" cy="557" r="9" fill="#6a4f92"/><circle cx="190" cy="594" r="9" fill="none" stroke="#a38cbf" stroke-width="2"/>
+      <path d="M216 557h136m-136 37h190" stroke="#ddd3e9" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="647" y="260" width="416" height="266" rx="25" fill="#2d2144"/>
+      <rect x="679" y="292" width="48" height="48" rx="12" fill="#584374"/>
+      <path d="M703 301l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#e4d6f8"/>
+      <text x="746" y="324" fill="#fdfaff" font-size="25" font-weight="700">AI assistant</text>
+      <rect x="679" y="369" width="352" height="69" rx="13" fill="#49375f"/>
+      <text x="698" y="411" fill="#f6eefc" font-size="20">Draft a feedback form…</text>
+      <rect x="679" y="457" width="146" height="40" rx="10" fill="#e1d0f4"/>
+      <text x="752" y="483" fill="#302048" font-size="18" font-weight="700" text-anchor="middle">Generate</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 800" width="1160" height="800">
+  <defs>
+    <filter id="shadow" x="-20%" y="-25%" width="140%" height="160%"><feDropShadow dx="0" dy="20" stdDeviation="22" flood-color="#182c2b" flood-opacity=".2"/></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M0 40V0h40" fill="none" stroke="#516d62" opacity=".23"/></pattern>
+  </defs>
+  <rect width="1160" height="800" fill="#b5c6bd"/>
+  <rect width="1160" height="800" fill="url(#grid)"/>
+  <g font-family="Arial, sans-serif" filter="url(#shadow)">
+    <rect x="115" y="131" width="930" height="538" rx="31" fill="#18322e"/>
+    <path d="M115 212h930" stroke="#3e5851" stroke-width="2"/>
+    <circle cx="158" cy="172" r="6" fill="#9abea9"/><circle cx="181" cy="172" r="6" fill="#648075"/><circle cx="204" cy="172" r="6" fill="#48685d"/>
+    <text x="996" y="179" text-anchor="end" fill="#c7ded1" font-size="17" letter-spacing="3">DATABASE MANAGEMENT</text>
+    <rect x="157" y="255" width="301" height="370" rx="22" fill="#25433c"/>
+    <g stroke="#b1dbc4" stroke-width="4">
+      <path d="M229 346v107c0 22 33 40 79 40s79-18 79-40V346" fill="#31594d"/>
+      <ellipse cx="308" cy="346" rx="79" ry="38" fill="#25433c"/>
+      <path d="M229 400c0 22 33 40 79 40s79-18 79-40" fill="none"/>
+    </g>
+    <text x="308" y="562" text-anchor="middle" fill="#ecf4ee" font-size="29" font-weight="700">MySQL</text>
+    <text x="503" y="310" fill="#ecf4ee" font-size="36" font-weight="700">Backup history</text>
+    <g fill="#25433c"><rect x="503" y="348" width="498" height="74" rx="13"/><rect x="503" y="436" width="498" height="74" rx="13"/></g>
+    <g fill="#ecf4ee" font-size="21"><text x="526" y="393">Database backup</text><text x="526" y="481">Database backup</text></g>
+    <g fill="#b1dbc4"><circle cx="958" cy="385" r="13"/><circle cx="958" cy="473" r="13"/></g>
+    <path d="m952 385 4 4 8-8m-12 92 4 4 8-8" fill="none" stroke="#18322e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="503" y="545" width="145" height="49" rx="10" fill="#b1dbc4"/>
+    <text x="575" y="576" fill="#18322e" font-size="19" text-anchor="middle" font-weight="700">Restore</text>
+  </g>
+</svg>

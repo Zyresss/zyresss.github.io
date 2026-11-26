@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <linearGradient id="edge" x1="88" y1="17" x2="28" y2="111" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#342722"/><stop offset=".23" stop-color="#bc9066"/><stop offset=".47" stop-color="#33231b"/><stop offset=".63" stop-color="#e6d3bc"/><stop offset=".83" stop-color="#a7704f"/><stop offset="1" stop-color="#33231b"/>
+    </linearGradient>
+    <linearGradient id="face" x1="33" y1="10" x2="83" y2="114" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#302721"/><stop offset=".42" stop-color="#17130f"/><stop offset="1" stop-color="#0f0c0a"/>
+    </linearGradient>
+  </defs>
+  <path d="M63 10c6-1 9 20 18 29 10 11 29 14 31 20 2 8-19 8-29 19-10 10-11 32-18 33-9 2-11-19-21-30S13 70 9 62s16-13 28-22C50 31 53 11 63 10Z" fill="url(#edge)" stroke="#211710" stroke-opacity=".8"/>
+  <path d="M59 9c7-1 9 22 18 31 9 10 31 14 32 19 1 6-20 8-31 19-9 9-11 30-17 32-7 2-10-21-20-31C30 68 9 67 8 60c-2-6 21-13 31-23C49 27 51 10 59 9Z" fill="url(#face)" stroke="#5b483a" stroke-width="1.1"/>
+  <path d="M9 60c3 1 7 2 12 2m41-51c2 3 3 7 5 13m36 35 5 1m-45 47c2-2 3-5 3-8" stroke="#a18061" stroke-opacity=".8" stroke-linecap="round"/>
+</svg>

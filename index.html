@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Angar Yacine is a computer science engineering student at USTHB specializing in cybersecurity. Explore his web projects, experience, and technical stack.">
+  <meta name="theme-color" content="#f5f1eb">
+  <title>Angar Yacine — Student Developer</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="#home" data-name>Angar Yacine</a>
+      <details class="menu">
+        <summary aria-label="Navigation menu"><span class="menu-dots" aria-hidden="true"></span></summary>
+        <nav class="menu-links" aria-label="Main navigation">
+          <a href="#about">About Me</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#stack">My Stack</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="opening">
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner wrap">
+          <div class="hero-lockup">
+            <img class="hero-mark hero-mark--star" src="assets/spark.svg" alt="" width="120" height="120">
+            <h1 id="hero-title">Front-End<br>Developer</h1>
+            <img class="hero-mark hero-mark--bolt" src="assets/bolt.svg" alt="" width="120" height="140">
+          </div>
+          <div class="hero-meta">
+            <span class="hero-year">©<span data-year>2026</span></span>
+            <span class="hero-label">/Development &amp; Cybersecurity</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="portrait-track">
+        <div class="portrait-pin">
+          <figure class="portrait">
+            <img src="assets/portrait.jpg" alt="Angar Yacine working at a laptop" width="900" height="1026" fetchpriority="high">
+          </figure>
+        </div>
+      </div>
+
+      <section id="about" class="bio" aria-labelledby="bio-title">
+        <div class="bio-grid wrap">
+          <div class="bio-lead">
+            <h2 class="section-title" id="bio-title">Hey!</h2>
+            <p>I’m <span data-name>Angar Yacine</span>, a fourth-year computer science engineering student specializing in cybersecurity at USTHB.</p>
+          </div>
+          <div class="bio-copy">
+            <p>I build web apps from the interface to the database. My projects give me a way to apply what I learn in class and pick up new tools along the way.</p>
+            <p>I’m interested in what happens under the hood: how interfaces connect to APIs and databases, and where security fits into those decisions.</p>
+            <a class="arrow-link" href="#contact">Get in touch <span class="arrow-box" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="statement" aria-label="Development focus">
+      <div class="statement-sticky wrap">
+        <p data-scroll-words>I like building tools that take a task people already do and make it easier, whether that’s keeping track of assignments or backing up a database.</p>
+      </div>
+    </section>
+
+    <section class="section wrap" id="experience" aria-labelledby="experience-title">
+      <h2 class="section-title section-heading" id="experience-title">Education &amp;<br> Experience</h2>
+      <div class="experience-list">
+        <article class="experience-row">
+          <div><p class="eyebrow">Education / Fourth year</p><h3>USTHB</h3></div>
+          <p>Computer science engineering, specializing in cybersecurity, at the University of Science and Technology Houari Boumediene. Coursework includes data structures and algorithms, object-oriented programming, databases, and web development.</p>
+        </article>
+        <article class="experience-row">
+          <div><p class="eyebrow">Internship</p><h3>SEAAL</h3></div>
+          <p>Studied how SEAAL’s IT teams are organized and how they handle systems administration, database management, and network engineering.</p>
+        </article>
+        <article class="experience-row">
+          <div><p class="eyebrow">Capture the flag / <time datetime="2026">2026</time></p><h3>INGEHACK 5.0</h3></div>
+          <p>Participated in a cybersecurity capture-the-flag competition organized by Ingeniums Club in Algeria.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 class="section-title" id="projects-title">Featured<br>Projects</h2>
+        <a class="arrow-link" href="work.html">View all work <span class="arrow-box" aria-hidden="true">↗</span></a>
+      </div>
+      <div class="project-grid">
+        <a class="project project--featured" href="work.html#classbase">
+          <div class="project-visual project-visual--classbase"><img src="assets/classbase-dashboard.jpg" alt="" width="1440" height="742" loading="lazy"></div>
+          <h3>ClassBase</h3><p>AI study toolkit and assignment planner</p>
+        </a>
+        <a class="project" href="work.html#forms">
+          <div class="project-visual project-visual--forms"><img src="assets/forms-builder-preview.svg" alt="" width="1440" height="742" loading="lazy"></div>
+          <h3>Forms</h3><p>AI-assisted form builder</p>
+        </a>
+        <a class="project" href="work.html#dbms">
+          <div class="project-visual project-visual--dbms"><img src="assets/dbms-dashboard-preview.svg" alt="" width="1440" height="742" loading="lazy"></div>
+          <h3>DBMS</h3><p>MySQL backup and restore web app</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="stack" aria-labelledby="stack-title">
+      <h2 class="section-title section-heading" id="stack-title">My Stack</h2>
+      <div class="stack-grid">
+        <article class="stack-card">
+          <span class="stack-number" aria-hidden="true">01</span>
+          <h3>Frontend</h3>
+          <ul class="tech-list" role="list"><li>React</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Bulma CSS</li></ul>
+        </article>
+        <article class="stack-card">
+          <span class="stack-number" aria-hidden="true">02</span>
+          <h3>Backend &amp; Programming</h3>
+          <ul class="tech-list" role="list"><li>Node.js</li><li>Express.js</li><li>Python</li><li>C</li><li>Google Gemini API</li></ul>
+        </article>
+        <article class="stack-card">
+          <span class="stack-number" aria-hidden="true">03</span>
+          <h3>Databases &amp; Data</h3>
+          <ul class="tech-list" role="list"><li>SQL</li><li>MySQL</li><li>Oracle Database</li><li>MongoDB</li><li>Firebase</li></ul>
+        </article>
+        <article class="stack-card">
+          <span class="stack-number" aria-hidden="true">04</span>
+          <h3>Developer &amp; Security Tools</h3>
+          <ul class="tech-list" role="list"><li>Linux</li><li>Git</li><li>VS Code</li><li>GDB</li><li>Ghidra</li><li>IDA</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact wrap" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <div><h2 class="section-title" id="contact-title">Let’s talk.</h2><p>Have an internship opportunity, a project idea, or a question about my work? I’d be happy to hear from you.</p></div>
+        <div class="social-links" data-socials hidden>
+          <a data-email hidden aria-label="Email"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+          <a data-github hidden aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.6-3.37-1.18-3.37-1.18-.45-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.03a9.6 9.6 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.37.2 2.39.1 2.64.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg></a>
+          <a data-linkedin hidden aria-label="LinkedIn"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9h3v10H5zm6 10V9h3v1.7a3.3 3.3 0 0 1 6 2V19h-3v-5a1.5 1.5 0 0 0-3 0v5z"/><circle cx="6.5" cy="5.5" r="1.5"/></svg></a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" aria-describedby="contact-help">
+        <label for="name">Name</label>
+        <input name="name" id="name" placeholder="Enter your name" autocomplete="name" maxlength="100" required>
+        <label for="email">Email</label>
+        <input name="email" id="email" type="email" placeholder="Enter your email" autocomplete="email" maxlength="254" required>
+        <label for="message">Message</label>
+        <textarea name="message" id="message" placeholder="What would you like to discuss?" rows="5" maxlength="1500" required></textarea>
+        <button type="submit" disabled>Copy message</button>
+        <p class="form-help" id="contact-help">Preview: this copies your message. Nothing is sent.</p>
+        <p class="form-status" role="status"></p>
+        <noscript><p>Enable JavaScript to use this form.</p></noscript>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <h2>Building<br>for the web.</h2>
+        <div><h3>/Quick links</h3><nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#about">About Me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#stack">My Stack</a><a href="#contact">Contact</a></nav></div>
+        <div><h3>/Contact</h3><a class="footer-contact" href="#contact" data-contact>Get in touch <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <div class="footer-watermark" data-name aria-hidden="true">Angar Yacine</div>
+    </div>
+  </footer>
+</body>
+</html>
